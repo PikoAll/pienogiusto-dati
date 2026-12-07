@@ -1,37 +1,37 @@
 {
-  "pubblicato": "2026-12-06T08:17:07Z",
-  "prezziDel": "2026-12-05T08:00:00+01:00",
+  "pubblicato": "2026-12-07T08:16:17Z",
+  "prezziDel": "2026-12-06T08:00:00+01:00",
   "sorgenti": {
     "anagrafica": {
-      "byte": 3582719,
-      "righe": 24007,
+      "byte": 3582497,
+      "righe": 24006,
       "codifica": "utf-8",
       "separatore": "|",
-      "estrazione": "2026-12-05"
+      "estrazione": "2026-12-06"
     },
     "prezzi": {
-      "byte": 3942998,
-      "righe": 92842,
+      "byte": 3943634,
+      "righe": 92857,
       "codifica": "utf-8",
       "separatore": "|",
-      "estrazione": "2026-12-05"
+      "estrazione": "2026-12-06"
     }
   },
-  "impianti_anagrafica": 24007,
-  "impianti_pubblicati": 21629,
+  "impianti_anagrafica": 24006,
+  "impianti_pubblicati": 21627,
   "impianti_precedenti": 21629,
   "province": 107,
-  "comuni": 5268,
+  "comuni": 5269,
   "scarti": {
     "coordinate_mancanti": 4,
     "prezzo_fuori_range": 12,
-    "senza_prezzi": 2374
+    "senza_prezzi": 2375
   },
   "cancelli": {
     "impianti": {
       "ok": true,
-      "valore": 0.0,
-      "soglia": "<= 0.1 rispetto a 21629 (n=21629)"
+      "valore": 9.2e-05,
+      "soglia": "<= 0.1 rispetto a 21629 (n=21627)"
     },
     "prezzi_fuori_range": {
       "ok": true,
@@ -70,7 +70,7 @@
     },
     "comuni": {
       "ok": true,
-      "valore": 5268,
+      "valore": 5269,
       "soglia": ">= 5000"
     },
     "comuni_bbox": {
@@ -84,7 +84,7 @@
       "soglia": "== 0"
     }
   },
-  "byte_pubblicati": 1521996,
-  "byte_comuni": 87086,
-  "durata_s": 14.76
+  "byte_pubblicati": 1521755,
+  "byte_comuni": 87097,
+  "durata_s": 14.06
 }
